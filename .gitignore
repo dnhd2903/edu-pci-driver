@@ -1,0 +1,30 @@
+# File build (kernel, BusyBox, ứng dụng, test)
+build/
+
+# File build của kernel module
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+*.a
+.tmp_versions/
+Module.symvers
+modules.order
+
+# Image của kernel và initramfs
+bzImage
+vmlinux
+*.cpio
+*.cpio.gz
+*.img
+*.qcow2
+
+# Editor và file tạm
+.vscode/
+.idea/
+*.swp
+*~
+.~lock.*#
+~$*
+.DS_Store
